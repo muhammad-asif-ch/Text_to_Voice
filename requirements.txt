@@ -1,0 +1,4 @@
+python 3.10
+win32com.client module
+pywin32 module
+vs code or other IDE such as PyCharm etc.
